@@ -14,7 +14,8 @@
       "REST APIs",
       "Git"
     ],
-    "github": "https://github.com/DanielPeraltaLlamas/restaurant-reservation-microservices"
+    "github": "https://github.com/DanielPeraltaLlamas/restaurant-reservation-microservices",
+    "demo": false
   },
   {
     "name": "Lisbon Metro Mobile Application",
@@ -32,6 +33,28 @@
       "Android Studio",
       "Git"
     ],
-    "github": "https://github.com/Garfa9909/Metro-Lisboa"
+    "github": "https://github.com/Garfa9909/Metro-Lisboa",
+    "demo": false
+  },
+
+  {
+    "name": "3D Geometry Calculator",
+    "description": "Interactive web-based calculator for computing and classifying 3D affine rigid motions (isometries), featuring exact symbolic output in fractions and square roots.",
+    "functionalities": [
+      "Computes exact transformation matrices for glide reflections, screw motions, and rotational symmetries",
+      "Classifies any 3x3 rigid motion via orthogonality checks, rank calculation, QR decomposition, and eigendecomposition",
+      "Custom client-side formatter that converts floating-point results into exact fractions and square roots"
+    ],
+    "technologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "MathJS",
+      "Numeric.js",
+      "Git"
+    ],
+    "github": "https://github.com/Garfa9909/geometry-calculator",
+    "demo": true,
+    "demoUrl": "https://garfa9909.github.io/geometry-calculator/"
   }
 ]

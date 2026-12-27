@@ -16,6 +16,10 @@ async function createContent()
 async function createProject(p)
 {
   content = document.getElementById("content")
+  demoUrl = ""
+  demo = p["demo"]
+  if(demo)
+    demoUrl = `<a href = "${p["demoUrl"]}" target = "_blank"> Demo </a>`
   content.innerHTML += `
   <article class = "project-container" id = "project-${p["name"]}">
     <h2 class = "project-title"> ${p["name"]} </h2>
@@ -24,7 +28,8 @@ async function createProject(p)
     <section class = "project-specs" id = "specs-${p["name"]}"> </section>
     <h3 class = "subtitle"> Stack </h3>
     <section class = "project-stack" id = "stack-${p["name"]}"> </section>
-    <a href = "${p["github"]}" target = "_blank"> GitHub </a>
+    <div class = "project-links">
+    <a href = "${p["github"]}" target = "_blank"> GitHub </a>`+ demoUrl + `</div>
   </article>`
 
   specs = p["functionalities"]
